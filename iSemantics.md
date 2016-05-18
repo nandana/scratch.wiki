@@ -53,7 +53,7 @@ WHERE {
 ## String similarity analysis of DBpedia properties
 
 * [Normalized Levenshtein with 0.85 threshold](https://figshare.com/articles/SImilar_property_names_using_Normalized_Levenshtein_with_0_85_threshold/1491432)
-*[Jaccard Similarity](https://figshare.com/articles/Dbpedia_2015_04_properties_Jaccard_Similarity/3166954)
+* [Jaccard Similarity](https://figshare.com/articles/Dbpedia_2015_04_properties_Jaccard_Similarity/3166954)
 
 
 ## Semantic analysis
