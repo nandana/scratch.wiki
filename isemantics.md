@@ -1,0 +1,44 @@
+Table of Contents
+=================
+
+  * [DBpedia property analysis](#dbpeida-property-analysis)
+  * [DBpedia query log analysis](#dppedia-query-log-analysis)
+  * [DBpedia query log analysis](#dppedia-query-log-analysis)
+
+
+## DBpeida property analysis 
+
+* Get top 10 dbp properties 
+
+```javascript
+select ?p (count(?s) as ?count) where
+{
+   ?s ?p ?o .
+   FILTER(regex(STR(?p), "http://dbpedia.org/property/", "i"))
+} group by ?p
+order by desc(?count)
+limit 10
+```
+
+* Count the number of distinct dbo properties 
+
+
+* Count the number of distinct dbp properties
+
+## DBpedia query log analysis
+
+* Count the number of distinct queries that use both dbo and dbp properties
+
+```javascript
+PREFIX sp:<http://spinrdf.org/sp#>
+PREFIX lsqv: <http://lsq.aksw.org/vocab#>
+SELECT COUNT DISTINCT (?id) as ?count 
+FROM <http://dbpedia.org>
+WHERE { 
+    ?id lsqv:mentionsPredicate ?dbo;
+        lsqv:mentionsPredicate ?dbp .
+    FILTER(regex(STR(?dbo), "http://dbpedia.org/ontology/", "i") 
+                 && regex(STR(?dbp), "http://dbpedia.org/property/", "i"))
+}
+```
+
