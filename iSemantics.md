@@ -8,7 +8,7 @@ Table of Contents
   * [DBpedia query log analysis](#dppedia-query-log-analysis)
 
 
-## DBpeida property analysis 
+## DBpedia property analysis 
 
 * Get top 10 dbp properties 
 
