@@ -5,8 +5,9 @@ Table of Contents
 
   * [DBpedia property analysis](#dbpeida-property-analysis)
   * [DBpedia query log analysis](#dppedia-query-log-analysis)
-  * [DBpedia query log analysis](#dppedia-query-log-analysis)
-
+  * [Preprocessing](#preprocessing)
+  * [Syntactic analysis](#syntactic-analysis)
+  * [Semantic analysis](#semantic-analysis)
 
 ## DBpedia property analysis 
 
