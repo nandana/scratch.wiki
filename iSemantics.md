@@ -1,3 +1,5 @@
+Short URL: [http://tinyurl.com/iSemantics](http://tinyurl.com/iSemantics)
+
 Table of Contents
 =================
 
